@@ -1,0 +1,8 @@
+{
+  "name": "LUMIÈRE — Haute Botanical & Clinical Skincare",
+  "description": "LUMIÈRE crafts precision luxury skincare blending Swiss bio-fermentation science with cold-pressed botanical actives in warm frosted glass.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
